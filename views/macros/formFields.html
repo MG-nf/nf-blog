@@ -1,0 +1,18 @@
+{% macro textInput(label, placeholder, type) %}
+
+<!-- what about id / required / error msg? -->
+<div class="form-floating">
+    <input class="form-control" id="name" type="{{ type }}" placeholder="{{ placeholder }}" data-sb-validations="required" />
+    <label for="name">{{ label }}</label>
+    <div class="invalid-feedback" data-sb-feedback="name:required">A name is required.</div>
+</div>
+
+{% endmacro %}
+
+{% macro textArea(label, placeholder) %}
+<div class="form-floating">
+    <textarea class="form-control" id="message" placeholder="{{ placeholder }}" style="height: 12rem" data-sb-validations="required"></textarea>
+    <label for="message">{{ label }}</label>
+    <div class="invalid-feedback" data-sb-feedback="message:required">A message is required.</div>
+</div>
+{% endmacro %}

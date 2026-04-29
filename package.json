@@ -1,0 +1,18 @@
+{
+  "type": "module",
+  "scripts": {
+    "build:watch": "tsc --watch",
+    "start:dev": "nodemon dist/index.js",
+    "dev": "concurrently \"npm run build:watch\" \"npm run start:dev\" "
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.1",
+    "prettier": "^3.8.3",
+    "prettier-plugin-jinja-template": "^2.1.0",
+    "tsx": "^4.21.0"
+  },
+  "dependencies": {
+    "slugify": "^1.6.9"
+  }
+}
